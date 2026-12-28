@@ -18,3 +18,5 @@
 2. Mở **phpMyAdmin**, tạo cơ sở dữ liệu và import tệp `database/library_db.sql`.
 3. Kiểm tra cấu hình kết nối tại `config/database.php`.
 4. Truy cập `http://localhost/quanly_thuvien` (Tài khoản mặc định: `admin` / Mật khẩu: `123456`).
+##Video demo vận hành
+https://drive.google.com/file/d/1riaGhZZF6Ssp62RGQSknmrpgybMloKbx/view?usp=sharing
